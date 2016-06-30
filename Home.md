@@ -5,7 +5,7 @@ Welcome to the openlager wiki!  OpenLager is a "better openlog":
 * It fits in a smaller form factor.
 * And it has a flip-up microSD connector that is better at retaining the card in crashes and hard landings.
 
-OpenLager is easy to use with async serial.  First, wire according to the diagram below (an example of an OpenPilot-style connector is in the drawing).  Note that you should attach the flight board's `TX` to openlager's `RX` pin
+OpenLager is easy to use with async serial.  First, wire according to the diagram below (an example of an OpenPilot-style connector is in the drawing).  Note that you should attach the flight board's `TX` to openlager's `RX` pin!
 
 ![Cabling diagram](https://cloud.githubusercontent.com/assets/90903/16476344/5b94a7d4-3e3b-11e6-870b-53d76c161a85.png)
 

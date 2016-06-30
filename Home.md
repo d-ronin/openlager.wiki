@@ -1,4 +1,4 @@
-Welcome to the openlager wiki!  OpenLager is a "better openlog":
+Welcome to the openLager wiki!  OpenLager is a "better openlog":
 
 * It's faster-- 4 bit SD interface clocked at 19.2MHz with DMA.
 * It has buffer memory to ride out times when the SD card is busy-- 125kbytes in current firmware.
